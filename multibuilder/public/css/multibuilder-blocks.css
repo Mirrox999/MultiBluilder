@@ -1,0 +1,162 @@
+/* Gutenberg Block Styles */
+.wp-block-multibuilder-editor-block,
+.wp-block-multibuilder-template-block {
+    margin: 20px 0;
+}
+
+.multibuilder-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Block Container */
+.multibuilder-template-content[data-template-id] {
+    position: relative;
+}
+
+.multibuilder-template-content[data-template-id]:before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    background: linear-gradient(45deg, transparent, rgba(0, 115, 170, 0.1), transparent);
+    border-radius: 8px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.multibuilder-template-content[data-template-id]:hover:before {
+    opacity: 1;
+}
+
+/* Message Styles */
+.mb-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 500;
+    z-index: 10000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    display: none;
+}
+
+.mb-message-success {
+    background-color: #28a745;
+}
+
+.mb-message-error {
+    background-color: #dc3545;
+}
+
+/* Tooltip Styles */
+.mb-tooltip {
+    background: #1d2327;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    max-width: 200px;
+    word-wrap: break-word;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.mb-tooltip:after {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border: 5px solid transparent;
+    border-bottom-color: #1d2327;
+}
+
+/* Button Ripple Effect */
+.mb-button,
+.mb-btn-default {
+    position: relative;
+    overflow: hidden;
+}
+
+.mb-ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(0);
+    animation: mb-ripple-effect 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes mb-ripple-effect {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* Focus Styles */
+.mb-focused {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* Mobile Adjustments */
+.mb-mobile-view .mb-button,
+.mb-mobile-view .mb-btn-default {
+    font-size: 14px;
+    padding: 10px 16px;
+}
+
+.mb-mobile-view h1 { font-size: 1.8rem; }
+.mb-mobile-view h2 { font-size: 1.5rem; }
+.mb-mobile-view h3 { font-size: 1.3rem; }
+.mb-mobile-view h4 { font-size: 1.1rem; }
+.mb-mobile-view h5 { font-size: 1rem; }
+.mb-mobile-view h6 { font-size: 0.9rem; }
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .multibuilder-content,
+    .multibuilder-shortcode-content,
+    .multibuilder-template-content {
+        color: #f0f0f0;
+    }
+    
+    .mb-tooltip {
+        background: #f0f0f0;
+        color: #1d2327;
+    }
+    
+    .mb-tooltip:after {
+        border-bottom-color: #f0f0f0;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    .mb-fade-in,
+    .mb-slide-up,
+    .mb-button,
+    .mb-btn-default,
+    .mb-ripple {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .mb-button,
+    .mb-btn-default {
+        border: 2px solid;
+    }
+    
+    .multibuilder-error {
+        border-width: 2px;
+    }
+}

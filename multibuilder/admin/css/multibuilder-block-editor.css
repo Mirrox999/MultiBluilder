@@ -1,0 +1,91 @@
+.multibuilder-gutenberg-block {
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    background: #f8f9fa;
+    margin: 20px 0;
+}
+
+.multibuilder-block-header h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #1d2327;
+}
+
+.multibuilder-block-header p {
+    margin: 0 0 15px 0;
+    color: #646970;
+    font-size: 14px;
+}
+
+.multibuilder-block-placeholder {
+    text-align: center;
+    padding: 40px 20px;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    background: #fff;
+    margin: 15px 0;
+}
+
+.multibuilder-block-placeholder p {
+    margin: 0 0 20px 0;
+    color: #646970;
+    font-size: 16px;
+}
+
+.multibuilder-block-preview {
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 15px 0;
+    min-height: 100px;
+    overflow: hidden;
+}
+
+.multibuilder-template-block {
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    background: #f8f9fa;
+    margin: 20px 0;
+}
+
+.multibuilder-template-placeholder {
+    text-align: center;
+    padding: 40px 20px;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.multibuilder-template-placeholder h3 {
+    margin: 0 0 10px 0;
+    color: #1d2327;
+}
+
+.multibuilder-template-placeholder p {
+    margin: 0;
+    color: #646970;
+}
+
+.multibuilder-template-header h4 {
+    margin: 0 0 15px 0;
+    color: #1d2327;
+    font-size: 16px;
+}
+
+.multibuilder-template-preview {
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    padding: 15px;
+    min-height: 100px;
+    overflow: hidden;
+}
+
+.multibuilder-template-loading {
+    text-align: center;
+    padding: 40px;
+    color: #646970;
+}
